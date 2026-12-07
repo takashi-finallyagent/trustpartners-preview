@@ -1,0 +1,1 @@
+import{t as e}from"./track.BKBuv9iD.js";try{let t=sessionStorage.getItem(`lead_pending`);t!==null&&(e(`generate_lead`,{inquiry_type:t||`unknown`}),sessionStorage.removeItem(`lead_pending`))}catch{}

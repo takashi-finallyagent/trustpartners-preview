@@ -1,0 +1,1 @@
+function e(e,t={}){let n=window;n.dataLayer=n.dataLayer||[],typeof n.gtag==`function`?n.gtag(`event`,e,t):n.dataLayer.push({event:e,...t})}export{e as t};
