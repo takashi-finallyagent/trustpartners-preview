@@ -699,6 +699,22 @@ textarea {
 .prose th {
   background: var(--accent-tint);
 }
+/* スマホでは、表を画面の幅に収める */
+@media (max-width: 767px) {
+  .prose table {
+    table-layout: fixed;
+    font-size: 0.92rem;
+  }
+  .prose th,
+  .prose td {
+    padding: 10px 8px;
+    overflow-wrap: anywhere;
+  }
+}
+/* 文章や表の中の電話番号は、途中で改行させない */
+:is(p, td) > a[href^='tel:']:not([class]) {
+  white-space: nowrap;
+}
 .prose blockquote {
   margin-inline: 0;
   padding: 16px 20px;
@@ -1424,6 +1440,14 @@ body[data-accent='inherit'] {
   font-family: var(--font-en);
   font-size: 1.25rem;
   letter-spacing: .04em;
+}
+
+.footer__addr[data-astro-cid-jo6i4kqk] a[data-astro-cid-jo6i4kqk].footer__x {
+  font-family: inherit;
+  font-size: .95rem;
+  letter-spacing: 0;
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 
 .footer__nav[data-astro-cid-jo6i4kqk] {

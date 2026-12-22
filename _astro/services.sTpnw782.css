@@ -1,0 +1,269 @@
+.wage__box[data-astro-cid-r4at6wkg] {
+  position: relative;
+  overflow: hidden;
+  display: grid;
+  gap: 28px;
+  padding: clamp(26px, 5vw, 60px);
+  border-radius: 28px;
+  background: radial-gradient(120% 140% at 100% 0%, #b42b3152 0%, transparent 45%),
+      radial-gradient(90% 120% at 0% 100%, #2580724d 0%, transparent 50%),
+      var(--navy-900);
+  color: #d7dcec;
+  box-shadow: var(--shadow-lg);
+  --pf-line: 255 255 255;
+  --pf-alpha: .1;
+  --pf-hi: 120 145 235;
+  --pf-hi2: 232 96 100;
+  --pf-hi3: 240 196 112;
+  --pf-fill: .5;
+}
+
+.wage__box[data-astro-cid-r4at6wkg] .pf {
+  opacity: .45;
+}
+
+.wage__head[data-astro-cid-r4at6wkg], .wage__cards[data-astro-cid-r4at6wkg], .wage__cta[data-astro-cid-r4at6wkg] {
+  position: relative;
+  z-index: 1;
+}
+
+.wage[data-astro-cid-r4at6wkg] .eyebrow[data-astro-cid-r4at6wkg] {
+  color: #f0a3a6;
+}
+
+.wage[data-astro-cid-r4at6wkg] .eyebrow[data-astro-cid-r4at6wkg]:after {
+  content: "";
+  width: 28px;
+  height: 1px;
+  background: currentColor;
+}
+
+.wage__head[data-astro-cid-r4at6wkg] {
+  text-align: center;
+  container-type: inline-size;
+}
+
+.wage__title[data-astro-cid-r4at6wkg] {
+  display: grid;
+  justify-items: center;
+  margin-top: 10px;
+  color: #fff;
+  line-height: 1.2;
+}
+
+.wage__kicker[data-astro-cid-r4at6wkg] {
+  margin-bottom: 10px;
+  font-size: clamp(1rem, .9rem + .5vw, 1.3rem);
+  letter-spacing: .08em;
+  color: #d7dcec;
+}
+
+.wage__and[data-astro-cid-r4at6wkg] {
+  display: grid;
+  place-items: center;
+  width: 2.1em;
+  height: 2.1em;
+  margin: 6px 0 2px;
+  border-radius: 50%;
+  background: var(--red-600);
+  color: #fff;
+  font-size: clamp(1rem, .8rem + 1vw, 1.5rem);
+  box-shadow: 0 4px #6e1418;
+}
+
+.wage__ask[data-astro-cid-r4at6wkg] {
+  margin-top: 18px;
+  padding: 0 .2em;
+  font-size: clamp(1rem, 6vw, 2rem);
+  font-size: clamp(1rem, 7.4cqi, 2rem);
+  white-space: nowrap;
+  background: linear-gradient(#0000 62%, #c8383ebf 62%);
+}
+
+.wage__lead[data-astro-cid-r4at6wkg] {
+  max-width: 40em;
+  margin: 18px auto 0;
+  line-height: 1.9;
+}
+
+.d3[data-astro-cid-r4at6wkg] {
+  position: relative;
+  display: inline-block;
+  white-space: nowrap;
+  padding: 0 .1em .14em 0;
+  font-family: var(--font-head);
+  font-weight: 700;
+  font-size: clamp(1.4rem, 7.2vw, 5.4rem);
+  font-size: clamp(1.4rem, 10.2cqi, 5.4rem);
+  line-height: 1.2;
+  letter-spacing: .02em;
+  transform: perspective(900px) rotateX(16deg);
+  transform-origin: 50% 100%;
+  --side: #8a5a14;
+  --side-dark: #4a2e06;
+}
+
+.d3--red[data-astro-cid-r4at6wkg] {
+  --side: #b42b31;
+  --side-dark: #5c1014;
+}
+
+.d3[data-astro-cid-r4at6wkg]:before {
+  content: attr(data-text);
+  content: attr(data-text) / "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  padding: inherit;
+  color: var(--side);
+  text-shadow: .01em .012em 0 var(--side),
+      .02em .024em 0 var(--side),
+      .03em .036em 0 var(--side),
+      .04em .048em 0 var(--side),
+      .05em .06em 0 var(--side-dark),
+      .06em .072em 0 var(--side-dark),
+      .07em .084em 0 var(--side-dark),
+      .09em .14em .16em #0000008c;
+}
+
+.d3__face[data-astro-cid-r4at6wkg] {
+  position: relative;
+  color: #0000;
+  -webkit-background-clip: text;
+  background-clip: text;
+  background-image: linear-gradient(110deg, #0000 42%, #ffffffe6 50%, #0000 58%), linear-gradient(#fff8e2 0%, #f6d98f 42%, #d9a43f 58%, #f8e6b0 100%);
+  background-size: 260% 100%, 100% 100%;
+  background-position: 160% 0, 0 0;
+  background-repeat: no-repeat;
+  animation: 5s ease-in-out 1.2s infinite d3-shine;
+}
+
+.d3--red[data-astro-cid-r4at6wkg] .d3__face[data-astro-cid-r4at6wkg] {
+  background-image: linear-gradient(110deg, #0000 42%, #fffffff2 50%, #0000 58%), linear-gradient(#fff 0%, #ffe9ea 48%, #ffc4c6 60%, #fff 100%);
+  animation-delay: 2.2s;
+}
+
+@keyframes d3-shine {
+  0%, 55% {
+    background-position: 160% 0, 0 0;
+  }
+
+  100% {
+    background-position: -60% 0, 0 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .d3__face[data-astro-cid-r4at6wkg] {
+    animation: none;
+  }
+}
+
+.motion-off .d3__face[data-astro-cid-r4at6wkg] {
+  animation: none;
+}
+
+.wage__cta[data-astro-cid-r4at6wkg] {
+  justify-content: center;
+}
+
+.wage__cards[data-astro-cid-r4at6wkg] {
+  list-style: none;
+  display: grid;
+  gap: 16px;
+}
+
+@media (width >= 720px) {
+  .wage__cards[data-astro-cid-r4at6wkg] {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.wage-card[data-astro-cid-r4at6wkg] {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  height: 100%;
+  padding: 22px;
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  color: var(--body);
+  text-decoration: none;
+  border-top: 5px solid var(--care-700);
+  transition: transform .25s, box-shadow .25s;
+  --card: var(--care-700);
+  --card-soft: var(--care-50);
+}
+
+.wage-card--baseup[data-astro-cid-r4at6wkg] {
+  border-top-color: var(--red-600);
+  --card: var(--red-600);
+  --card-soft: var(--red-50);
+}
+
+.wage-card[data-astro-cid-r4at6wkg]:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow);
+}
+
+.wage-card__top[data-astro-cid-r4at6wkg] {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.wage-card__icon[data-astro-cid-r4at6wkg] {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  background: var(--card);
+  color: #fff;
+}
+
+.wage-card__tag[data-astro-cid-r4at6wkg] {
+  font-size: .89rem;
+  font-weight: 700;
+  color: var(--card);
+  line-height: 1.5;
+}
+
+.wage-card__title[data-astro-cid-r4at6wkg] {
+  font-family: var(--font-head);
+  font-size: clamp(1.3rem, 1.15rem + .6vw, 1.55rem);
+  font-weight: 700;
+  color: var(--ink);
+  line-height: 1.4;
+}
+
+.wage-card__text[data-astro-cid-r4at6wkg] {
+  font-size: 1rem;
+  line-height: 1.8;
+}
+
+.wage-card__chips[data-astro-cid-r4at6wkg] {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.wage-card__chips[data-astro-cid-r4at6wkg] span[data-astro-cid-r4at6wkg] {
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: var(--card-soft);
+  color: var(--ink);
+  font-size: .89rem;
+  font-weight: 700;
+}
+
+.wage-card__more[data-astro-cid-r4at6wkg] {
+  margin-top: auto;
+  padding-top: 4px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 700;
+  color: var(--card);
+}
