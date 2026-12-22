@@ -1,5 +1,6 @@
 .xsec__grid[data-astro-cid-uudpjvgy] {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 28px;
 }
 
@@ -17,6 +18,10 @@
 
 .xsec__lead[data-astro-cid-uudpjvgy] {
   margin-top: -8px;
+}
+
+.xsec__lead[data-astro-cid-uudpjvgy] span[data-astro-cid-uudpjvgy], .xfeed__who[data-astro-cid-uudpjvgy] b[data-astro-cid-uudpjvgy] span[data-astro-cid-uudpjvgy] {
+  display: inline-block;
 }
 
 .xsec__btn[data-astro-cid-uudpjvgy] {
@@ -66,12 +71,12 @@
   color: var(--ink);
 }
 
-.xfeed__who[data-astro-cid-uudpjvgy] span[data-astro-cid-uudpjvgy] {
+.xfeed__who[data-astro-cid-uudpjvgy] > span[data-astro-cid-uudpjvgy] {
   font-size: .89rem;
   color: var(--muted);
 }
 
-@media (width <= 399px) {
+@media (width <= 30em) {
   .xfeed__follow[data-astro-cid-uudpjvgy] {
     display: none;
   }
@@ -90,7 +95,23 @@
 
 .xfeed__posts[data-astro-cid-uudpjvgy] {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   padding: 4px 12px 8px;
+}
+
+@media (width <= 339px) {
+  .xfeed[data-astro-cid-uudpjvgy] {
+    width: auto;
+    max-width: none;
+    justify-self: stretch;
+    margin-inline: calc(-1 * var(--gutter));
+    border-inline: 0;
+    border-radius: 0;
+  }
+
+  .xfeed__posts[data-astro-cid-uudpjvgy] {
+    padding-inline: 4px;
+  }
 }
 
 .xfeed__posts[data-astro-cid-uudpjvgy] blockquote.twitter-tweet {
@@ -109,6 +130,10 @@
 
 .xfeed__posts[data-astro-cid-uudpjvgy] .twitter-tweet-rendered {
   margin-inline: auto !important;
+}
+
+.xfeed__posts[data-astro-cid-uudpjvgy] iframe {
+  max-width: 100% !important;
 }
 
 .xfeed__empty[data-astro-cid-uudpjvgy] {

@@ -2,8 +2,9 @@
   position: relative;
   overflow: hidden;
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 28px;
-  padding: clamp(26px, 5vw, 60px);
+  padding: clamp(28px, 5vw, 60px) clamp(12px, 4.4vw, 60px);
   border-radius: 28px;
   background: radial-gradient(120% 140% at 100% 0%, #b42b3152 0%, transparent 45%),
       radial-gradient(90% 120% at 0% 100%, #2580724d 0%, transparent 50%),
@@ -45,6 +46,7 @@
 
 .wage__title[data-astro-cid-r4at6wkg] {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   justify-items: center;
   margin-top: 10px;
   color: #fff;
@@ -53,8 +55,10 @@
 
 .wage__kicker[data-astro-cid-r4at6wkg] {
   margin-bottom: 10px;
-  font-size: clamp(1rem, .9rem + .5vw, 1.3rem);
-  letter-spacing: .08em;
+  font-size: calc(min(4.8vw, 1.3rem) * var(--fit, 1));
+  font-size: calc(min(5.9cqi, 1.3rem) * var(--fit, 1));
+  letter-spacing: .06em;
+  white-space: nowrap;
   color: #d7dcec;
 }
 
@@ -74,8 +78,8 @@
 .wage__ask[data-astro-cid-r4at6wkg] {
   margin-top: 18px;
   padding: 0 .2em;
-  font-size: clamp(1rem, 6vw, 2rem);
-  font-size: clamp(1rem, 7.4cqi, 2rem);
+  font-size: calc(min(5.8vw, 2rem) * var(--fit, 1));
+  font-size: calc(min(7.3cqi, 2rem) * var(--fit, 1));
   white-space: nowrap;
   background: linear-gradient(#0000 62%, #c8383ebf 62%);
 }
@@ -84,6 +88,11 @@
   max-width: 40em;
   margin: 18px auto 0;
   line-height: 1.9;
+  text-wrap: balance;
+}
+
+.wage__lead[data-astro-cid-r4at6wkg] span[data-astro-cid-r4at6wkg] {
+  display: inline-block;
 }
 
 .d3[data-astro-cid-r4at6wkg] {
@@ -93,8 +102,8 @@
   padding: 0 .1em .14em 0;
   font-family: var(--font-head);
   font-weight: 700;
-  font-size: clamp(1.4rem, 7.2vw, 5.4rem);
-  font-size: clamp(1.4rem, 10.2cqi, 5.4rem);
+  font-size: calc(min(8vw, 5.4rem) * var(--fit, 1));
+  font-size: calc(min(10.3cqi, 5.4rem) * var(--fit, 1));
   line-height: 1.2;
   letter-spacing: .02em;
   transform: perspective(900px) rotateX(16deg);
@@ -170,6 +179,7 @@
 .wage__cards[data-astro-cid-r4at6wkg] {
   list-style: none;
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 16px;
 }
 
@@ -184,7 +194,7 @@
   flex-direction: column;
   gap: 10px;
   height: 100%;
-  padding: 22px;
+  padding: 22px clamp(14px, 5vw, 22px);
   border-radius: var(--radius-lg);
   background: var(--surface);
   color: var(--body);
